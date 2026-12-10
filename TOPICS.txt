@@ -1,0 +1,15 @@
+cyberpunk-2077
+cyberpunk-2077-windows
+cyberpunk-2077-offline
+cyberpunk-2077-tool
+save-editor
+savegame
+cyberpunk-2077-save-editor
+cyberpunk-2077-config-editor
+cyberpunk-2077-profile-manager
+cyberpunk-2077-save-editor-windows
+cyberpunk-2077-attribute-perk-editing
+cyberpunk-2077-inventory-money
+cyberpunk-2077-quest-flags
+cyberpunk-2077-save-validation
+cyberpunk-2077-backups
